@@ -1,0 +1,49 @@
+# ==============================================================================
+# Penzu Export Data (Sensitive personal journal entries & checkpoints)
+# ==============================================================================
+posts.json
+posts.jsonl
+export_state.json
+*.tmp
+
+# ==============================================================================
+# Generated Export Output Directories
+# ==============================================================================
+google_docs_export/
+obsidian_notes/
+by_year/
+individual_entries/
+Penzu_Journal_Complete.*
+*.docx
+*.txt
+
+# ==============================================================================
+# Browser Session Profiles & Chrome Data
+# ==============================================================================
+chrome_session/
+*.pma
+
+# ==============================================================================
+# Python Cache, Bytecode & Virtual Environments
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# ==============================================================================
+# Operating System & IDE Artifacts
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
